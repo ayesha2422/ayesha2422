@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi 👋 I'm Gagguturu Ayesha
 
-<!--
-**ayesha2422/ayesha2422** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Data Scientist  
+💻 Machine Learning & Python Enthusiast  
+📍 Andhra Pradesh, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+I am passionate about building intelligent systems using Machine Learning and Data Science.  
+I enjoy solving real-world problems using Python and data-driven approaches.
+
+---
+
+## 🛠 Technical Skills
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- SQL
+- Machine Learning
+
+---
+
+## 📊 Featured Project
+
+### 🔹 Predictive Analytics Project
+Built ML models using Linear Regression & Random Forest to predict energy outcomes.
+
+👉 [View Project](https://github.com/ayesha2422/Predictive-Analytics-Project)
+
+---
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/gagguturuayesha/)
+- 💻 [Portfolio Website](https://ayesha2422.github.io)
+- 📧 ayeshuayesha841@gmail.com
